@@ -1,7 +1,9 @@
 {
   "permissions": {
     "allow": [
-      "PowerShell(Start-Process \"c:\\\\Users\\\\Muhammet AK\\\\Desktop\\\\yakinda-aktif\\\\index.html\")"
+      "PowerShell(Start-Process \"c:\\\\Users\\\\Muhammet AK\\\\Desktop\\\\yakinda-aktif\\\\index.html\")",
+      "PowerShell(git config --global user.name)",
+      "PowerShell(git config --global user.email)"
     ]
   }
 }
