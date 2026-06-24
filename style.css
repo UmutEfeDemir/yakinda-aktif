@@ -166,6 +166,10 @@ p {
   color: #a4d62e;
 }
 
+.icon-whatsapp {
+  color: #25d366;
+}
+
 /* ---------- Animations ---------- */
 
 @keyframes dig {

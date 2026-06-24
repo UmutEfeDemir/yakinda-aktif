@@ -3,7 +3,20 @@
     "allow": [
       "PowerShell(Start-Process \"c:\\\\Users\\\\Muhammet AK\\\\Desktop\\\\yakinda-aktif\\\\index.html\")",
       "PowerShell(git config --global user.name)",
-      "PowerShell(git config --global user.email)"
+      "PowerShell(git config --global user.email)",
+      "PowerShell(git remote add origin https://github.com/UmutEfeDemir/yakinda-aktif.git)",
+      "PowerShell(git push -u origin main)",
+      "PowerShell(Resolve-DnsName -Name temasreklam.com -Type A -ErrorAction SilentlyContinue)",
+      "PowerShell(Resolve-DnsName -Name www.temasreklam.com -Type CNAME -ErrorAction SilentlyContinue)",
+      "PowerShell(Resolve-DnsName -Name temasreklam.com -Type NS -ErrorAction SilentlyContinue)",
+      "PowerShell(nslookup temasreklam.com)",
+      "PowerShell(nslookup www.temasreklam.com)",
+      "PowerShell(nslookup -type=NS temasreklam.com)",
+      "PowerShell(nslookup temasreklam.com 8.8.8.8)",
+      "PowerShell(nslookup www.temasreklam.com 8.8.8.8)",
+      "PowerShell(nslookup -type=NS temasreklam.com 8.8.8.8)",
+      "PowerShell(nslookup -type=NS temasreklam.com 1.1.1.1)",
+      "PowerShell(nslookup temasreklam.com 1.1.1.1)"
     ]
   }
 }
